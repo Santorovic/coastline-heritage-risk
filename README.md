@@ -71,7 +71,8 @@ Notes for Windows with conda:
 `data/sites/` (in this repository) holds the site points and polygons, the
 attributes scored by photo-interpretation, the values read from the rasters and
 the review counts. The 8 normalized Hazard factors (about 130 MB) are archived
-on Zenodo: download them into `data/factors/` (see [data/README.md](data/README.md)).
+on Zenodo, https://doi.org/10.5281/zenodo.24781193: download them into `data/factors/`
+(see [data/README.md](data/README.md)).
 
 To use data stored elsewhere, create `config/local.yaml` (ignored by Git) with only
 the values that differ on your computer, or set `COASTLINE_DATA_DIR`.
@@ -152,6 +153,9 @@ To reproduce the article start from script 01 with the archived factors.
 ## Citation
 
 See [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).
+
+- Code (all versions): https://doi.org/10.5281/zenodo.24781563 (v1.0.0: https://doi.org/10.5281/zenodo.24781564)
+- Data (input factors and results): https://doi.org/10.5281/zenodo.24781193
 
 ## Funding
 

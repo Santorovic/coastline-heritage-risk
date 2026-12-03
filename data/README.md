@@ -26,7 +26,8 @@ NaN outside the island), about 130 MB in total:
 `SAI.tif`, `BUI.tif`, `LSI.tif`, `CPI.tif`, `FFI.tif`, `RNI.tif`, `SLRI.tif`, `FHI.tif`
 
 These are the exact inputs of the article. Download them from the Zenodo record
-of the article (DOI to be added) into `data/factors/`.
+https://doi.org/10.5281/zenodo.24781193 (folder `factors/` of the zip) into `data/factors/`.
+The same record holds all the results of the article (`results/`).
 
 ## Raw datasets (not redistributed): `data/raw/`
 

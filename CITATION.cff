@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the article and the software as below."
-title: "COASTLINE: data-driven multi-hazard risk framework for coastal archaeological heritage"
+title: "COASTLINE: data-driven multi-hazard risk framework for heritage sites"
 version: 1.0.0
 date-released: 2026-12-03
 license: MIT
@@ -9,7 +9,7 @@ authors:
   - family-names: Santoro
     given-names: Pietro Marco
     affiliation: "Cyprus University of Technology"
-# doi: 10.5281/zenodo.XXXXXXX      <- add the Zenodo DOI after the first release
+doi: 10.5281/zenodo.24781563
 repository-code: "https://github.com/Santorovic/coastline-heritage-risk"
 keywords: [cultural heritage, multi-hazard risk, remote sensing, GIS, Cyprus, cascade weighting]
 preferred-citation:
