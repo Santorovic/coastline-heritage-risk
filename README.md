@@ -43,7 +43,7 @@ tests/                       unit tests + regression tests against the article
 Python 3.10 or later.
 
 ```bash
-git clone https://github.com/<github-user>/coastline-heritage-risk.git
+git clone https://github.com/Santorovic/coastline-heritage-risk.git
 cd coastline-heritage-risk
 python -m venv .venv
 # Windows: .venv\Scripts\activate      Linux/macOS: source .venv/bin/activate
